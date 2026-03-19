@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#080810</color>
+    <color name="surface">#12121E</color>
+    <color name="orange">#FF6B35</color>
+    <color name="purple">#A78BFA</color>
+    <color name="green">#34D399</color>
+    <color name="blue">#60A5FA</color>
+    <color name="red">#F87171</color>
+    <color name="text">#F0F0F4</color>
+    <color name="muted">#666680</color>
+    <color name="colorPrimary">#FF6B35</color>
+    <color name="colorPrimaryDark">#080810</color>
+    <color name="colorAccent">#FF6B35</color>
+</resources>
